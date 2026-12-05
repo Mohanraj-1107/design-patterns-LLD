@@ -21,6 +21,7 @@
     - Creational
         - singleton - ✅
         - factory - ✅
+        - abstract_factory - ✅
 
 
 ### Reference  : [github](https://github.com/ashishps1/awesome-low-level-design)
