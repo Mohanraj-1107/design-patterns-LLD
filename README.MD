@@ -22,6 +22,7 @@
         - singleton - ✅
         - factory - ✅
         - abstract_factory - ✅
+        - Builder - ✅
 
 
 ### Reference  : [github](https://github.com/ashishps1/awesome-low-level-design)
