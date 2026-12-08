@@ -22,8 +22,11 @@
         - singleton - ✅
         - factory - ✅
         - abstract_factory - ✅
-        - Builder - ✅
+        - builder - ✅
         - Prototype - ✅
+
+    - Structural
+        -   adapter - ✅
 
 
 ### Reference  : [github](https://github.com/ashishps1/awesome-low-level-design)
