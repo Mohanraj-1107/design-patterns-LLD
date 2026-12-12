@@ -27,6 +27,7 @@
 
     - Structural
         -   adapter - ✅
+        -   bridge - ✅
 
 
 ### Reference  : [github](https://github.com/ashishps1/awesome-low-level-design)
