@@ -29,6 +29,7 @@
         -   adapter - ✅
         -   bridge - ✅
         -   composite - ✅
+        -   decorator - ✅
 
 
 ### Reference  : [github](https://github.com/ashishps1/awesome-low-level-design)
