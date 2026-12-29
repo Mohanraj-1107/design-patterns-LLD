@@ -30,6 +30,7 @@
         -   bridge - ✅
         -   composite - ✅
         -   decorator - ✅
+        -   facade - ✅
 
 
 ### Reference  : [github](https://github.com/ashishps1/awesome-low-level-design)
